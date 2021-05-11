@@ -1,0 +1,1 @@
+![SNS_ERD](https://user-images.githubusercontent.com/64186984/117854219-3e179880-b2c4-11eb-8515-8f249b03e9ed.png)
